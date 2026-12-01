@@ -240,6 +240,12 @@ fun HeartRateScreen(
 
         Spacer(modifier = Modifier.height(8.dp))
 
+        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.Center) {
+            Button(onClick = onDecreaseHeartRate) { Text("-")}
+            Spacer(modifier = Modifier.width(8.dp))
+            Button(onClick = onIncreaseHeartRate) { Text("+")}
+        }
+
         Text(text = "<- Swipe ->", color = Color.Gray, style = MaterialTheme.typography.bodySmall)
     }
 }
